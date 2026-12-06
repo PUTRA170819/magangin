@@ -1,0 +1,2 @@
+/* Beranda */
+MI.ui.init();

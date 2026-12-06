@@ -1,0 +1,72 @@
+/* Formulir Lamaran */
+.apply-hero { padding-top: 38px; min-height: 316px; }
+.apply-hero .back-link { font-size: 20px; }
+.apply-hero__txt { margin: 12px 0 0 clamp(0px, 8.5vw, 110px); }
+.apply-hero h1 { font-size: clamp(28px, 2.78vw, 40px); }
+.apply-hero p { font-size: clamp(15px, 1.39vw, 20px); margin-top: 8px; }
+.apply-chip { display: inline-flex; align-items: center; gap: 12px; background: rgba(255,255,255,.18); border-radius: 10px; padding: 10px 18px; margin-top: 20px; font-size: 16px; max-width: 100%; }
+.apply-chip img { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; }
+
+.stepper { display: flex; align-items: center; justify-content: center; margin: 70px auto 0; padding: 0 16px; }
+.stepper__dot { width: 95px; height: 95px; border-radius: 50%; background: #767676; color: #fff; font-size: 36px; font-weight: 700; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.stepper__dot.is-active { background: var(--navy); }
+.stepper__dot.is-done { background: var(--green); color: #10367d; }
+.stepper__dot svg { width: 52px; height: 52px; }
+.stepper__line { width: clamp(40px, 15.4vw, 222px); height: 4px; background: #767676; }
+.stepper__line.is-done { background: var(--green); }
+
+.apply-form { max-width: 1008px; margin: 64px auto 0; padding: 0 16px 56px; }
+.a-card { background: #fff; border-radius: 25px; box-shadow: var(--shadow); padding: 62px 56px 56px; margin-bottom: 47px; }
+.a-card h2 { font-size: 32px; font-weight: 600; color: var(--navy); margin: 0 0 22px; }
+.a-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 31px; }
+.apply-form label, .a-lab { display: block; font-size: 20px; font-weight: 500; margin-bottom: 8px; }
+.a-lab--2 { margin-top: 32px; } .a-lab small { font-size: 16px; color: #666; font-weight: 400; }
+.a-input { width: 100%; height: 60px; background: var(--input-bg); border: 1.5px solid #767676; border-radius: 12px; padding: 0 20px; font-size: 18px; outline: none; }
+.a-input:focus, .manual select:focus, .manual input:focus { border-color: var(--navy); box-shadow: 0 0 0 3px rgba(16,54,125,.18); }
+.a-sub { font-size: 16px; margin: -18px 0 18px; color: #333; }
+
+.drop { background: var(--input-bg); border: 1px solid #767676; border-radius: 12px; height: 150px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; cursor: pointer; transition: background .15s, border-color .15s; padding: 0 12px; text-align: center; }
+.drop:hover, .drop.is-over { background: #eef5fa; border-color: var(--sky); }
+.drop svg { width: 30px; height: 30px; color: #444; }
+.drop p { margin: 0; font-size: 16px; }
+.drop__t { font-weight: 600; } .drop__t b { color: var(--navy); }
+.drop__s { color: #666; font-size: 15px !important; }
+.drop.has-file { border-color: var(--green); background: #f3ffe9; }
+.drop.has-file .drop__t { color: var(--navy); word-break: break-all; }
+
+.a-card--sched { min-height: 639px; }
+.sched { display: flex; flex-direction: column; gap: 20px; }
+.sched__row { display: flex; gap: 20px; }
+.sched__opt { display: flex !important; align-items: center; gap: 14px; background: var(--input-bg); border: 1.5px solid #767676; border-radius: 12px; min-height: 72px; padding: 8px 20px; cursor: pointer; margin: 0 !important; flex: 1; font-weight: 400 !important; }
+.sched__opt input, .rec-opt input { position: absolute; opacity: 0; pointer-events: none; }
+.sched__opt b { font-weight: 400; font-size: 18px; display: block; }
+.sched__opt small { display: block; font-size: 14px; color: #666; }
+.sched__opt:has(input:checked) { border-color: var(--navy); background: #f6f8fb; }
+.sched__opt:has(input:checked) b { color: var(--navy); }
+.input:checked + .mi-radio__dot, .sched__opt input:checked + .mi-radio__dot, .rec-opt input:checked + .mi-radio__dot { background: var(--navy); box-shadow: inset 0 0 0 5px var(--radio); }
+.sched__upl { width: 198px; height: 72px; background: var(--input-bg); border: 1.5px solid #767676; border-radius: 12px; display: flex; align-items: center; justify-content: center; gap: 12px; font-size: 18px; font-weight: 500; flex-shrink: 0; }
+.sched__upl:hover { border-color: var(--navy); }
+.sched__ok { margin-left: auto; display: flex; align-items: center; gap: 12px; }
+.sched__ok em { font-style: normal; background: #1d4ed8; background: #1668e3; color: #fff; font-size: 14px; padding: 4px 14px; border-radius: 6px; }
+.sched__ok svg { background: #1668e3; color: #fff; border-radius: 6px; padding: 3px; width: 28px; height: 28px; }
+.sched__ok.d-none { display: none !important; }
+.sched__opt.is-file small { color: var(--navy); font-weight: 600; }
+.manual { margin-top: 14px; border: 1.5px solid var(--navy); background: #f6f8fb; border-radius: 12px; padding: 20px; }
+.manual__row { display: flex; gap: 14px; margin-bottom: 14px; flex-wrap: wrap; align-items: center; }
+.manual select, .manual input { height: 50px; background: var(--input-bg); border: 1.5px solid #767676; border-radius: 10px; padding: 0 16px; font-size: 17px; font-weight: 500; outline: none; }
+.manual__day { width: 130px; } .manual__time { width: 170px; } .manual__name { flex: 1; min-width: 180px; }
+.manual__del { border: 0; background: none; color: var(--red); font-size: 22px; display: flex; }
+.manual__add { display: inline-flex; align-items: center; gap: 12px; height: 50px; padding: 0 30px; background: #f6f8fb; border: 2px dashed var(--navy); border-radius: 10px; color: var(--navy); font-size: 17px; font-weight: 500; }
+
+.a-card--rec { padding-bottom: 50px; }
+.rec-opt { display: flex !important; align-items: center; gap: 16px; background: var(--input-bg); border: 1.5px solid #767676; border-radius: 12px; min-height: 60px; padding: 0 20px; margin: 0 0 16px !important; cursor: pointer; font-size: 16px !important; font-weight: 400 !important; }
+.rec-opt:has(input:checked) { border-color: var(--navy); background: #f6f8fb; }
+.apply-submit { display: flex; justify-content: center; }
+.apply-submit .mi-btn { width: 640px; max-width: 100%; box-shadow: none; }
+
+@media (max-width: 767.98px) {
+  .a-card { padding: 30px 20px; } .a-grid { grid-template-columns: 1fr; }
+  .stepper__dot { width: 60px; height: 60px; font-size: 24px; } .stepper__dot svg { width: 32px; height: 32px; }
+  .sched__row { flex-direction: column; } .sched__upl { width: 100%; height: 60px; }
+  .a-card h2 { font-size: 24px; } .apply-hero__txt { margin-left: 0; }
+}
